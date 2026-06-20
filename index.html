@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Portfolio</title>
+  <link rel="stylesheet" href="style.css"> <link rel="icon" type="image/png" 
+    href="Logo.png">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&;display=swap" rel="stylesheet">
+  <style>
+
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif}
+    .glow-border{box-shadow:0 0 15px rgba(34,197,94,0.4),0 0 30px rgba(34,197,94,0.1)}
+    .glow-text{text-shadow:0 0 10px rgba(34,197,94,0.6)}
+    .glass{background:rgba(20,30,20,0.6);backdrop-filter:blur(12px);border:1px solid rgba(34,197,94,0.15)}
+    .skill-badge{transition:all 0.3s}
+    .cth:hover{transform:translateY(-4px);}
+    .skill-badge:hover{transform:translateY(-4px);box-shadow:0 0 20px rgba(34,197,94,0.5)}
+    .circuit-bg{background-image:radial-gradient(circle at 20% 80%,rgba(34,197,94,0.03) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(34,197,94,0.03) 0%,transparent 50%),linear-gradient(rgba(34,197,94,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(34,197,94,0.02) 1px,transparent 1px);background-size:100% 100%,100% 100%,60px 60px,60px 60px}
+    .btn-glow:hover{box-shadow:0 0 20px rgba(34,197,94,0.6);transform:translateY(-2px)}
+    .btn-glow{transition:all 0.3s}
+    .profile-ring{box-shadow:0 0 25px rgba(34,197,94,0.5),0 0 50px rgba(34,197,94,0.2)}
+    .le-sidebar a{display:block;padding:12px 20px;color:#ccc;text-decoration:none;border-left:3px solid transparent;transition:all 0.2s}
+    .le-sidebar a:hover,.le-sidebar a.active{background:rgba(0,255,153,0.1);color:#00ff99;border-left-color:#00ff99}
+    .le-card{background:#1e293b;border-radius:12px;padding:20px}
+    .le-btn{background:#00ff99;color:#000;font-weight:600;padding:8px 16px;border-radius:8px;border:none;cursor:pointer}
+    .le-btn:hover{opacity:0.9}
+    .le-table{width:100%;border-collapse:collapse}
+    .le-table th,.le-table td{padding:10px 12px;text-align:left;border-bottom:1px solid #334155}
+    .le-table th{color:#00ff99;font-weight:600}
+
+  </style>
+  
+ </head>
+ <body class="circuit-bg min-h-screen text-gray-200" style="background: rgb(10, 15, 10);">
+
+
+  
+  <div id="portfolio-view">
+   <nav class="fixed top-0 w-full z-50 glass">
+
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+
+     <span class="font-bold text-lg glow-text" style="color: rgb(34, 197, 94); font-weight: 700; font-style: normal; font-size: 16px;">Portfolio</span>
+     <div class="hidden md:flex gap-6 text-sm">
+      <a href="#portfolio-view" class="hover:text-green-400 transition-colors" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">Home</a>
+      <a href="#about" class="hover:text-green-400 transition-colors" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">About</a>
+      <a href="#skills" class="hover:text-green-400 transition-colors" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">Skills</a> 
+      <a href="#projects" class="hover:text-green-400 transition-colors" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">Projects</a> 
+      <a href="#contact" class="hover:text-green-400 transition-colors" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">Contact</a>
+     </div>
+
+    </div>
+
+   </nav>
+
+   <main>
+
+    <section class="flex flex-col items-center justify-center text-center px-6 pt-32 pb-20">
+     <div class="w-44 h-44 rounded-full overflow-hidden border-4 border-green-500 profile-ring mb-8">
+      <img class="w-full h-full object-cover" loading="lazy" src="profilephoto.jpg">
+     </div>
+     <p class="text-sm tracking-widest uppercase mb-2" style="color: rgb(156, 163, 175); font-weight: 500; font-style: normal; font-size: 13px;">Information Technology Student</p>
+     <h1 class="font-bold glow-text mb-2" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 40px;">James Yu</h1>
+     <p class="text-green-400 font-medium mb-6" style="color: rgb(34, 197, 94); font-weight: 500; font-style: normal; font-size: 20px;">Web Developer</p>
+     <p class="max-w-2xl text-gray-400 italic mb-8" style="color: rgb(156, 163, 175); font-weight: 400; font-style: normal; font-size: 16px;">
+      Passionate about learning, technology, and continuous improvement. Dedicated to developing practical skills through academic projects, problem-solving, and hands-on experiences in web development and information technology.</p>
+     <a href="#projects" class="btn-glow inline-block px-8 py-3 rounded-full font-semibold" style="background: rgb(34, 197, 94); color: rgb(10, 15, 10); font-weight: 600; font-style: normal; font-size: 16px;">View Projects</a>
+
+
+    </section>
+    <section id="about" class="max-w-4xl mx-auto px-6 py-20">
+     <div class="glass rounded-2xl p-8 md:p-12 glow-border" style="background: rgba(20, 30, 20, 0.6);">
+      <h2 class="font-bold mb-6 glow-text" style="color: rgb(34, 197, 94); font-weight: 700; font-style: normal; font-size: 24px;">About Me</h2>
+      <p class="text-gray-300 mb-4 leading-relaxed" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">Hello! I am James Yu, an Information Technology student who is passionate about technology, software development, and continuous learning. I enjoy creating websites, exploring new technologies, and developing projects that strengthen my technical and creative skills.</p>
+      <p class="text-gray-300 leading-relaxed" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">I am always eager to improve my knowledge in programming, web development, database management, and system design. Through academic projects and personal learning experiences, I strive to build a strong foundation for a successful career in the IT industry while contributing innovative solutions to real-world problems.</p>
+     </div>
+    </section>
+
+
+    <section id="skills" class="max-w-4xl mx-auto px-6 py-20">
+     <h2 class="font-bold text-center mb-12 glow-text" style="color: rgb(34, 197, 94); font-weight: 700; font-style: normal; font-size: 24px;">Skills</h2>
+     <div class="flex flex-wrap justify-center gap-4">
+
+
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">HTML</span>
+      
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">CSS</span> 
+      
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">Java</span> 
+      
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">Bootstrap</span> 
+      
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">Database Management</span>
+
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">Sql</span>
+
+      <span class="skill-badge glass px-5 py-2 rounded-full font-medium" style="color: rgb(34, 197, 94); font-weight: 400; font-style: normal; font-size: 16px;">JavaSwing</span>
+
+
+     </div>
+    </section>
+
+
+    <section id="projects" class="max-w-4xl mx-auto px-6 py-20">
+     <h2 class="font-bold text-center mb-12 glow-text" style="color: rgb(34, 197, 94); font-weight: 700; font-style: normal; font-size: 24px;">Projects</h2>
+     <div class="glass rounded-2xl overflow-hidden glow-border" style="background: rgba(20, 30, 20, 0.6);">
+      <img class="w-full h-56 object-cover" loading="lazy" src="LaundryEase.png">
+      <div class="p-8">
+       <h3 class="font-bold mb-4" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 22px;">LaundryEase Management System</h3>
+       <p class="text-gray-400 mb-6 leading-relaxed" style="color: rgb(156, 163, 175); font-weight: 400; font-style: normal; font-size: 16px;">LaundryEase is a comprehensive web-based laundry management system that automates customer management, transaction processing, payment handling, laundry tracking, receipt generation, and reporting.Click "See Details" and put the Username "Admin" and for the password is "Admin092006"</p><button class="btn-glow px-6 py-2 rounded-full font-semibold" style="background: rgb(34, 197, 94); color: rgb(10, 15, 10); font-weight: 600; font-style: normal; font-size: 16px;"><a href="https://jamesyu092006-create.github.io/LaundryManagementSystem/">See Details →</a></button>
+      </div>
+     </div>
+    </section>
+    
+    
+     <section id="projects" class="max-w-4xl mx-auto px-6 py-20">
+     <div class="glass rounded-2xl overflow-hidden glow-border" style="background: rgba(20, 30, 20, 0.6);">
+      <img class="w-full h-56 object-cover" loading="lazy" src="Lms.jpg">
+      <div class="p-8">
+       <h3 class="font-bold mb-4" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 22px;">LaundryEase Management System-Java based System</h3>
+       <p class="text-gray-400 mb-6 leading-relaxed" style="color: rgb(156, 163, 175); font-weight: 400; font-style: normal; font-size: 16px;">LaundryEase is a Java-based Laundry Management System designed to automate and simplify laundry shop operations. The system allows users to manage customer records, process laundry transactions, calculate service costs automatically, and store data securely using a MySQL database. It features CRUD operations, user authentication, search functionality, and role-based access for Admin and User accounts, improving efficiency, accuracy, and organization in laundry business management.
+      </p><button class="btn-glow px-6 py-2 rounded-full font-semibold" style="background: rgb(34, 197, 94); color: rgb(10, 15, 10); font-weight: 600; font-style: normal; font-size: 16px;"><a href="https://drive.google.com/drive/folders/18c-gkmww_2zSIQ7h7XD3NqO8cd17AVjY">See Details →</a></button>
+      </div>
+     </div>
+    </section>
+
+
+    <section id="contact" class="max-w-4xl mx-auto px-6 py-20">
+     <div class="glass rounded-2xl p-8 md:p-12 glow-border text-center" style="background: rgba(20, 30, 20, 0.6);">
+      <h2 class="font-bold mb-4 glow-text" style="color: rgb(34, 197, 94); font-weight: 700; font-style: normal; font-size: 24px;">Contact</h2>
+      <p class="text-gray-400 mb-8 max-w-xl mx-auto" style="color: rgb(156, 163, 175); font-weight: 400; font-style: normal; font-size: 16px;">Feel free to connect with me through the platforms below. I am always open to learning opportunities, collaborations, and professional networking.</p>
+      <div class="flex justify-center gap-6 mb-8">
+
+        <div class="cth">
+       <a href="mailto:jamesyu092006@email.com" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-green-500/20 transition-colors" aria-label="Email"><i class="fas fa-envelope" style="width:20px;height:20px;color:#22c55e"></i></a> 
+        </div>
+
+        <div class="cth">
+       <a href="https://www.facebook.com/james.yu.531202" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-green-500/20 transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f" style="width:20px;height:20px;color:#22c55e"></i></a> 
+        </div>
+
+        <div class="cth">
+       <a href="https://github.com/jamesyu092006-create" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-green-500/20 transition-colors" aria-label="GitHub"><i class="fab fa-github" style="width:20px;height:20px;color:#22c55e"></i></a>
+        </div>
+
+        <div class="cth">
+       <a href="https://www.linkedin.com/in/james-yu-893550418?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-green-500/20 transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in" style="width:20px;height:20px;color:#22c55e"></i></a>
+        </div>
+      
+      </div>
+      <p class="text-sm text-gray-500" style="color: rgb(107, 114, 128); font-weight: 400; font-style: normal; font-size: 16px;">Aspiring Web Developer • Information Technology Student</p>
+     </div>
+    </section>
+
+
+   </main>
+   <footer class="border-t border-green-900/30 py-6 text-center">
+    <p class="text-sm text-gray-500" style="color: rgb(107, 114, 128); font-weight: 400; font-style: normal; font-size: 16px;">James Yu — IT Portfolio © 2026</p>
+   </footer>
+</body></html>
